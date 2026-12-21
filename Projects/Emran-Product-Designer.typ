@@ -141,11 +141,12 @@ Product Designer with a software engineering background, building B2B SaaS and A
   "B2C Software as a Service Company",
   location: "Dhaka, Bangladesh",
 )
-- Cut the spatial-scanning workflow from 15 steps to five by introducing ML-assisted autocomplete, inline error recovery, and step-level cognitive-load audits. Simplified the path through onboarding while decreasing inbound support tickets
+- Implemented a Material Design-based system, standardized design documentation, and design workshops reducing workload by 50%  within first 3 months of joining.
+
+- Streamlined the user onboarding process, reducing the time it takes for new users to become active by 30%, leading to a significant improvement in user retention.
 
 - Reduced design-related PR review cycles from four rounds to one over three months by bridging design and engineering on a six-person cross-functional team and resolving implementation ambiguities earlier.
 
-- Designed the UX for a computer vision powered 3D spatial-scanning workflow and created an interactive in-app guide, validating the experience through three rounds of moderated testing with 24 users.
 
 #v(8pt)
 
@@ -155,13 +156,14 @@ Product Designer with a software engineering background, building B2B SaaS and A
   "Real Estate Technology Company",
   location: "Dhaka, Bangladesh",
 )
-- Implemented a Material Design-based system, standardized design documentation, and design workshops reducing workload by 50%  within first 3 months of joining.
+
+- Cut the spatial-scanning workflow from 15 steps to five by introducing ML-assisted autocomplete, inline error recovery, and step-level cognitive-load audits. Simplified the path through onboarding while decreasing inbound support tickets
 
 - Revamped and optimized web and iOS apps, boosting retention rate by 120% and increasing unique users by 80%.
 
 - Led the research and implementation of brand-new monetization strategies resulting in 8% increase in annual product revenue.
 
-- Streamlined the user onboarding process, reducing the time it takes for new users to become active by 30%, leading to a significant improvement in user retention.
+- Organized and monitored custom user interviews for Big data analysis and controlled A/B tests.
 
 
 #entry(
